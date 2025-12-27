@@ -21,12 +21,7 @@ def ask_continue():
 
 def main():
     parser = argparse.ArgumentParser(description="Organize files by type")
-    parser.add_argument(
-        "directory",
-        nargs="?",
-        help="Path to target directory"
-    )
-
+    parser.add_argument("directory", nargs="?", help="Path to target directory")
     args = parser.parse_args()
 
     directory = args.directory
